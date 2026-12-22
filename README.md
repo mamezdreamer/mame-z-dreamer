@@ -33,5 +33,6 @@ Double-click `index.html`. It should open in your browser. Internet is needed on
 ## Important
 - Do not publish private phone numbers, home addresses, or other personal information.
 - A public GitHub Pages site is visible to anyone.
+- Refreshing my personal website publication
 - The site currently uses a sample email and generic social-profile links. Replace them before sharing.
 - This starter site does not include a CV download until you add your own CV file and link.
