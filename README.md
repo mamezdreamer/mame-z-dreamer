@@ -1,4 +1,4 @@
-# Mame Z Dreamer — Personal Website
+# Muhammed Adem — Personal Website
 
 This is a responsive, one-page personal academic and professional portfolio website.
 
